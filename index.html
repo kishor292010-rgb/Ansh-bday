@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy Birthday, Ansh</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader">Wrapping your surprise…</div>
+<canvas id="fx"></canvas>
+<main>
+<section class="on">
+  <h1>A little something for Ansh</h1>
+  <button class="env" data-next aria-label="Open the envelope"><i></i><b>♥</b></button>
+  <div class="gift">🎁</div>
+  <button class="btn" data-next>Enter the celebration</button>
+</section>
+<section>
+  <p class="script">25 December 2026</p>
+  <h1 class="glow">Happy Birthday, Ansh!</h1>
+  <p>Today the whole sky is pink for you.</p>
+  <button class="btn" data-next>Bring out the cake</button>
+</section>
+<section id="cakeScreen">
+  <h2 id="cakeTitle">Make a Wish!</h2>
+  <div class="cake">
+    <div class="candles"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div>
+  </div>
+  <p id="micMsg" role="status">To blow out the candles, allow the microphone. Sound is checked on this device only and never recorded.</p>
+  <button class="btn" id="micBtn">Start the wish countdown</button>
+  <button class="btn alt" id="blowBtn">Blow Out Candles</button>
+  <button class="btn" id="cakeNext" data-next hidden>See the memories</button>
+</section>
+<section>
+  <h2>Five favourite memories</h2>
+  <div id="gallery"></div>
+  <button class="btn alt" id="slideBtn">Play slideshow</button>
+  <button class="btn" data-next>Read your letter</button>
+</section>
+<section>
+  <h2>A letter for you</h2>
+  <button class="env" id="letterEnv" aria-label="Open your letter"><i></i><b>♥</b></button>
+  <div id="letter" hidden></div>
+  <button class="btn" data-next>Open the surprises</button>
+</section>
+<section>
+  <h2>Surprise zone</h2>
+  <p>Tap a present.</p>
+  <div id="boxes"><button>🎁</button><button>🎁</button><button>🎁</button></div>
+  <p id="secret" class="script" role="status"></p>
+  <p>Scratch the card with your finger.</p>
+  <div class="scratch"><span id="scratchText"></span><canvas id="scratch" width="300" height="120"></canvas></div>
+  <button class="btn alt" id="wishBtn">Give me a random wish</button>
+  <p id="wish" class="script" role="status"></p>
+  <button class="btn" data-next>One last thing</button>
+</section>
+<section id="finale">
+  <h1 class="glow">Once Again, Happy Birthday Ansh!</h1>
+  <p id="final" class="script"></p>
+  <button class="btn" id="replay">Replay celebration</button>
+  <button class="btn alt" id="home">Return to beginning</button>
+</section>
+</main>
+<div id="viewer" hidden><img alt=""><p></p><button class="btn" id="prev">Previous</button><button class="btn" id="next">Next</button><button class="btn alt" id="close">Close</button></div>
+<nav>
+  <button id="music">Play music</button>
+  <input id="vol" type="range" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+  <button id="mute">Mute</button>
+  <button id="motion">Calm mode</button>
+  <button id="full">Fullscreen</button>
+</nav>
+<script src="js/config.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
